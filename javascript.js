@@ -16,9 +16,14 @@ function createCanvas(size) {
         // Build Brick
         let box = document.createElement('div');
         box.setAttribute("class", "gridBox")
+        let opacity = 0;
+        box.style.background = `rgba(0,0,0,${opacity})`
         
         // Hover Effect
-        box.addEventListener("mouseover", () => box.style.backgroundColor = `rgb(${generateRandomRGB()})`);
+        box.addEventListener("mouseover", () => {
+            box.style.background = `rgba(${generateRandomRGB()},${opacity+=0.1})`;
+            console.log(`rgba(${generateRandomRGB()},${opacity})`)
+        });
         // Put it in the container
         container.appendChild(box);
         container.style.width =`${16 * size}px`
