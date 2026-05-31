@@ -1,0 +1,24 @@
+/* Css Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+ol, ul {
+    list-style: none;
+}
+
+/* Style Below */
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    width: 256px;
+}
+
+.gridBox {
+    border: 1px solid black;
+    width: 16px;
+    height: 16px;
+}
